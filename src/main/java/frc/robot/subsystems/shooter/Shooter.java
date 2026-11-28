@@ -5,9 +5,9 @@
 package frc.robot.subsystems.shooter;
 
 import frc.lib.io.MotorIO.Setpoint;
-import frc.lib.subsystems.FlywheelMotorSubsystem;
+import frc.lib.subsystems.VelocitySubsystem;
 
-public class Shooter extends FlywheelMotorSubsystem {
+public class Shooter extends VelocitySubsystem {
   public static final Shooter mInstance = new Shooter();
 
   public static final Setpoint IDLE = Setpoint.withNeutralSetpoint();

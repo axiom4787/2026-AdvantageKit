@@ -5,9 +5,9 @@
 package frc.robot.subsystems.intake;
 
 import frc.lib.io.MotorIO.Setpoint;
-import frc.lib.subsystems.FlywheelMotorSubsystem;
+import frc.lib.subsystems.VelocitySubsystem;
 
-public class Intake extends FlywheelMotorSubsystem {
+public class Intake extends VelocitySubsystem {
   public static final Intake mInstance = new Intake();
 
   public static final Setpoint IDLE = Setpoint.withNeutralSetpoint();
