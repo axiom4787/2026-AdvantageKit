@@ -105,6 +105,11 @@ public class Util {
   public static class DistanceAngleConverter {
     private final Distance radius;
 
+    /**
+     * Creates a new DistanceAngleConverter with the given drum radius.
+     * 
+     * @param radius The drum radius.
+     */
     public DistanceAngleConverter(Distance radius) {
       this.radius = radius;
     }
@@ -179,6 +184,11 @@ public class Util {
           .make();
     }
 
+    /**
+     * Gets the drum radius used for conversions.
+     * 
+     * @return The drum radius.
+     */
     public Distance getDrumRadius() {
       return radius;
     }

@@ -25,6 +25,15 @@ public class HomingHelper<PosMeasure extends Measure<?>, VelMeasure extends Meas
 
     private HomingConfig() {}
 
+    /** 
+     * Creates a HomingConfig for angular mechanisms (Angle / AngularVelocity).
+     * 
+     * @param homePosition The position to set the mechanism to when homed.
+     * @param homingVoltage The voltage to apply to the mechanism during homing.
+     * @param homingTimeout The time to wait for the mechanism to home before giving up
+     * @param setHomedVelocity The maximum velocity where the mechanism is considered to be homed. (i.e. stall velocity)
+     * @return The created HomingConfig.
+     */
     public static HomingConfig<Angle, AngularVelocity> forAngular(
         Angle homePosition,
         Voltage homingVoltage,
@@ -38,6 +47,15 @@ public class HomingHelper<PosMeasure extends Measure<?>, VelMeasure extends Meas
       return config;
     }
 
+    /**
+     * Creates a HomingConfig for linear mechanisms (Distance / LinearVelocity).
+     * 
+     * @param homePosition The position to set the mechanism to when homed.
+     * @param homingVoltage The voltage to apply to the mechanism during homing.
+     * @param homingTimeout The time to wait for the mechanism to home before giving up.
+     * @param setHomedVelocity The maximum velocity where the mechanism is considered to be homed. (i.e. stall velocity)
+     * @return The created HomingConfig.
+     */
     public static HomingConfig<Distance, LinearVelocity> forLinear(
         Distance homePosition,
         Voltage homingVoltage,
