@@ -145,6 +145,16 @@ public class VelocitySubsystem extends MotorSubsystem {
   }
 
   /**
+   * Helper method to create a Setpoint with a target mechanism AngularVelocity (accounts for gear ratio).
+   *
+   * @param mechanismVelocity Target angular velocity of the mechanism.
+   * @return The created setpoint.
+   */
+  public Setpoint angularVelocitySetpoint(AngularVelocity mechanismVelocity) {
+    return Setpoint.withVelocitySetpoint(mechanismVelocity.times(gearRatio));
+  }
+
+  /**
    * Gets whether or not the subsystem is within an acceptable threshold of its velocity setpoint.
    *
    * @return Whether the subsystem is acceptably near its velocity setpoint. Returns false if not

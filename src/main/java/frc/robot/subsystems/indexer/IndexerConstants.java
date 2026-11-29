@@ -7,6 +7,7 @@ package frc.robot.subsystems.indexer;
 import com.revrobotics.spark.config.SparkBaseConfig;
 import com.revrobotics.spark.config.SparkBaseConfig.IdleMode;
 import com.revrobotics.spark.config.SparkMaxConfig;
+
 import edu.wpi.first.units.Units;
 import edu.wpi.first.units.measure.Dimensionless;
 import frc.lib.io.MotorIOSpark;
@@ -32,6 +33,8 @@ public class IndexerConstants {
 
   public static MotorIOSparkConfig getIOConfig() {
     MotorIOSparkConfig config = new MotorIOSparkConfig();
+
+    config.useFlex = false;
 
     config.mainConfig = getSparkConfig();
     config.mainID = kMainId;

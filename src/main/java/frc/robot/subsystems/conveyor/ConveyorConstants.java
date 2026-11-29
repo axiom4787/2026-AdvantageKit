@@ -34,6 +34,8 @@ public class ConveyorConstants {
   public static MotorIOSparkConfig getIOConfig() {
     MotorIOSparkConfig config = new MotorIOSparkConfig();
 
+    config.useFlex = false;
+
     config.mainConfig = getSparkConfig();
     config.mainID = kMainId;
 

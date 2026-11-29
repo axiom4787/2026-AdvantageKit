@@ -51,6 +51,8 @@ public class IntakeConstants {
   public static MotorIOSparkConfig getIOConfig() {
     MotorIOSparkConfig config = new MotorIOSparkConfig();
 
+    config.useFlex = true;
+
     config.mainConfig = getSparkConfig();
     config.mainID = kMotorId;
 

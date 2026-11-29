@@ -24,8 +24,7 @@ public class ShooterConstants {
   public static final double kI = 0;
   public static final double kD = 0.003;
 
-  public static final AngularVelocity kEpsilonThreshold =
-      Units.RadiansPerSecond.of(5); // Acceptable speed error
+  public static final AngularVelocity kEpsilonThreshold = Units.RadiansPerSecond.of(5); // Acceptable speed error
 
   public static SparkBaseConfig getSparkConfig() {
     SparkBaseConfig config = new SparkFlexConfig();
@@ -47,12 +46,14 @@ public class ShooterConstants {
   public static MotorIOSparkConfig getIOConfig() {
     MotorIOSparkConfig config = new MotorIOSparkConfig();
 
+    config.useFlex = true;
+
     config.mainConfig = getSparkConfig();
     config.mainID = kRightMotorId;
 
     config.followerConfig = getSparkConfig();
-    config.followerIDs = new int[] {kLeftMotorId};
-    config.followerOpposeMain = new boolean[] {true};
+    config.followerIDs = new int[] { kLeftMotorId };
+    config.followerOpposeMain = new boolean[] { true };
 
     config.unit = Units.Radians;
     config.time = Units.Seconds;
